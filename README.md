@@ -14,7 +14,7 @@ Interview answers structured for Indian IT, BPO and campus panels — not anothe
 
 ## The problem
 
-Interview answers structured for Indian IT, BPO and campus panels — not another generic fluency course.
+Demand is enormous and the shelf is saturated with generic fluency products. A gap exists only inside a named sub-niche, such as campus placements or one specific interview format.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
