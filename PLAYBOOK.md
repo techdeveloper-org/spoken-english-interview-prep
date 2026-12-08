@@ -10,7 +10,7 @@
 | **Production effort** | 60–90 founder-hours **[A]** |
 | **Status** | Not scheduled. Documented so the sub-niche is not lost with the category |
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -147,4 +147,4 @@ Revisit if **either**:
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [03 — AI for Indian Professions](03-ai-playbooks-indian-professions.md) · [11 — Career Transition](11-career-transition-playbooks.md)*
+*Related: [Playbook README](README.md · [03 — AI for Indian Professions](03-ai-playbooks-indian-professions.md) · [11 — Career Transition](11-career-transition-playbooks.md)*
